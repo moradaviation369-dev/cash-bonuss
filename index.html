@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>جاري توجيهك إلى Cashpub...</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background: #f4f7f6; }
+        .loader { border: 8px inset #1A54EF; border-radius: 50%; border-top: 8px solid #f3f3f3; width: 50px; height: 50px; animation: spin 1s linear infinite; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .msg { margin-top: 20px; color: #333; }
+    </style>
+</head>
+<body>
+
+    <div style="text-align: center;">
+        <div class="loader"></div>
+        <div class="msg">جاري تفعيل كود الهدية وتوجيهك للتسجيل...</div>
+    </div>
+
+    <script>
+        // كود الإحالة الخاص بك
+        const myCode = "51503001";
+
+        // تخزين الكود في ذاكرة المتصفح ليتم قراءته من موقع Cashpub
+        localStorage.setItem('codeRef', myCode);
+
+        // التوجيه إلى صفحة التسجيل بعد ثانية واحدة (لضمان الحفظ)
+        setTimeout(function() {
+            window.location.href = "https://www.cashpub.ma/subscribeMembreLightInitAction.do";
+        }, 1000);
+    </script>
+</body>
+</html>
